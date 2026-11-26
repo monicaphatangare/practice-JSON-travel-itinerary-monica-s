@@ -1,0 +1,46 @@
+
+{
+  "tripName": "My Vacation",
+
+  "traveler": {
+    "name": "Monica Sahane",
+    "contact": {
+      "email": "monica@gmail.com",
+      "phone": "1234567890"
+    }
+  },
+
+  "destinations": [
+    {
+      "location": "India",
+      "arrivalDate": "2026-06-10",
+      "departureDate": "2026-06-12",
+      "activities": [
+        {
+          "title": "Visit Family",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Visit Native place",
+          "time": "02:00 PM"
+        }
+      ]
+    },
+
+    {
+      "location": "Goa",
+      "arrivalDate": "2026-06-13",
+      "departureDate": "2026-06-15",
+      "activities": [
+        {
+          "title": "Visit Beach",
+          "time": "09:00 AM"
+        },
+        {
+          "title": "Visit Winery",
+          "time": "01:00 PM"
+        }
+      ]
+    }
+  ]
+}
