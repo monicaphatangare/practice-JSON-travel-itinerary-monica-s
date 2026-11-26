@@ -1,4 +1,5 @@
 
+
 {
   "tripName": "My Vacation",
 
@@ -15,6 +16,12 @@
       "location": "India",
       "arrivalDate": "2026-06-10",
       "departureDate": "2026-06-12",
+
+      "transportation": {
+        "mode": "Flight",
+        "cost": 500.00
+      },
+
       "activities": [
         {
           "title": "Visit Family",
@@ -31,6 +38,12 @@
       "location": "Goa",
       "arrivalDate": "2026-06-13",
       "departureDate": "2026-06-15",
+
+      "transportation": {
+        "mode": "Train",
+        "cost": 50.00
+      },
+
       "activities": [
         {
           "title": "Visit Beach",
@@ -39,6 +52,28 @@
         {
           "title": "Visit Winery",
           "time": "01:00 PM"
+        }
+      ]
+    },
+
+    {
+      "location": "Mumbai",
+      "arrivalDate": "2026-06-16",
+      "departureDate": "2026-06-18",
+
+      "transportation": {
+        "mode": "Bus",
+        "cost": 30.00
+      },
+
+      "activities": [
+        {
+          "title": "Visit Gateway of India",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Visit Marine Drive",
+          "time": "05:00 PM"
         }
       ]
     }
